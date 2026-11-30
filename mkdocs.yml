@@ -1,13 +1,47 @@
-site_name: Valeria Chazmava | Cybersecurity Portfolio
+site_name: Valeria Chazmava | Cybersecurity
+site_description: Cybersecurity Portfolio
 site_url: https://leviska9.github.io/
 
 theme:
   name: material
 
+  palette:
+    scheme: slate
+    primary: black
+    accent: pink
+
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+  icon:
+    logo: material/shield-outline
+
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+
+extra_css:
+  - stylesheets/extra.css
+  - stylesheets/achievements.css
+  - stylesheets/home.css
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.highlight
+  - pymdownx.superfences
+
 nav:
   - Home: index.md
   - About Me: about.md
   - Education: education.md
-  - Work Experience: work.md
+  - Experience: work.md
   - Projects: projects.md
-  - Awards: awards.md
+  - Achievements: awards.md
+
+copyright: Copyright &copy; 2026 Valeria Chazmava

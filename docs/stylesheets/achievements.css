@@ -1,0 +1,143 @@
+/* Compact achievements page â€” complements the existing extra.css. */
+.md-typeset .grid.cards.credential-cards,
+.md-typeset .grid.cards.competition-cards {
+  display: grid;
+  gap: .65rem;
+  margin: .85rem 0 1.5rem;
+  align-items: stretch;
+}
+.md-typeset .grid.cards.credential-cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+.md-typeset .grid.cards.competition-cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+.md-typeset .grid.cards.credential-cards > ul,
+.md-typeset .grid.cards.competition-cards > ul {
+  display: contents;
+}
+.md-typeset .grid.cards.credential-cards > ul > li,
+.md-typeset .grid.cards.competition-cards > ul > li {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  padding: .9rem .75rem;
+  background: linear-gradient(145deg, #291523, #160f19 65%, #100d13);
+  border: 1px solid #69334f;
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.md-typeset .grid.cards.credential-cards > ul > li:hover,
+.md-typeset .grid.cards.competition-cards > ul > li:hover {
+  border-color: #ec4899;
+  box-shadow: 0 5px 22px rgba(236, 72, 153, .13);
+  transform: translateY(-2px);
+}
+.md-typeset .grid.cards.credential-cards > ul > li {
+  text-align: center;
+  align-items: center;
+}
+.md-typeset .credential-cards > ul > li img {
+  display: block;
+  width: 108px !important;
+  height: 108px !important;
+  max-width: 100%;
+  object-fit: contain;
+  margin: .15rem auto .4rem;
+}
+.md-typeset .credential-cards > ul > li > p,
+.md-typeset .competition-cards > ul > li > p {
+  margin: .3rem 0;
+}
+.md-typeset .credential-cards > ul > li > p > strong {
+  color: #f9a8d4;
+  font-size: 1rem;
+}
+.md-typeset .credential-cards > ul > li > p:nth-child(3) {
+  font-size: .75rem;
+  line-height: 1.45;
+}
+.md-typeset .credential-cards > ul > li > p:last-child,
+.md-typeset .competition-cards > ul > li > p:last-child {
+  margin-top: auto;
+  padding-top: .65rem;
+}
+.md-typeset .credential-cards > ul > li > p:last-child a,
+.md-typeset .competition-cards > ul > li > p:last-child a {
+  display: inline-block;
+  padding: .32rem .65rem;
+  border: 1px solid #995072;
+  border-radius: 999px;
+  color: #fbcfe8;
+  text-decoration: none;
+  font-size: .72rem;
+  line-height: 1.4;
+}
+.md-typeset .credential-cards > ul > li > p:last-child a:hover,
+.md-typeset .competition-cards > ul > li > p:last-child a:hover {
+  background: #69334f;
+  color: #fff;
+}
+.md-typeset .ctf-feature {
+  padding: .9rem 1.15rem;
+  border: 1px solid #995072;
+  border-radius: 14px;
+  background: linear-gradient(110deg, #35182b, #20111d 60%, #130f17);
+  margin: .85rem 0 1.5rem;
+}
+.md-typeset .ctf-feature > p { margin: .25rem 0; }
+.md-typeset .achievement-number,
+.md-typeset .competition-cards > ul > li > p:nth-child(2) > strong,
+.md-typeset .ctf-feature > p:first-child > strong {
+  display: block;
+  font-size: 1.45rem;
+  line-height: 1.2;
+  color: #f9a8d4;
+  font-weight: 700;
+}
+.md-typeset .competition-cards > ul > li > ul {
+  display: block;
+  margin: .5rem 0 .5rem .85rem;
+  padding: 0;
+  font-size: .77rem;
+  line-height: 1.55;
+}
+.md-typeset .competition-cards > ul > li > ul > li {
+  display: list-item;
+  margin: .2rem 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  transform: none;
+  list-style: disc;
+}
+.md-typeset .credential-cards a:focus-visible,
+.md-typeset .competition-cards a:focus-visible {
+  outline: 2px solid #f9a8d4;
+  outline-offset: 4px;
+}
+/* Three credentials on desktop; stack on small screens. */
+@media screen and (max-width: 48em) {
+  .md-typeset .grid.cards.credential-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media screen and (max-width: 34em) {
+  .md-typeset .grid.cards.credential-cards,
+  .md-typeset .grid.cards.competition-cards {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .grid.cards.credential-cards > ul > li,
+  .md-typeset .grid.cards.competition-cards > ul > li {
+    transition: none;
+  }
+  .md-typeset .grid.cards.credential-cards > ul > li:hover,
+  .md-typeset .grid.cards.competition-cards > ul > li:hover {
+    transform: none;
+  }
+}
