@@ -1,0 +1,204 @@
+/* ===================================
+   PINK & BLACK CYBERSECURITY PORTFOLIO
+   =================================== */
+
+/* Main color palette */
+
+[data-md-color-scheme="slate"] {
+    --md-default-bg-color: #0b090e;
+    --md-default-fg-color: #f5eaf1;
+    --md-default-fg-color--light: #d4becd;
+    --md-default-fg-color--lighter: #a993a3;
+  
+    --md-primary-fg-color: #251321;
+    --md-primary-bg-color: #fff0f7;
+  
+    --md-accent-fg-color: #f472b6;
+    --md-typeset-a-color: #f9a8d4;
+  
+    --md-code-bg-color: #1b111c;
+    --md-code-fg-color: #fce7f3;
+  
+    --md-footer-bg-color: #100b12;
+    --md-footer-bg-color--dark: #080609;
+  }
+  
+  /* Website background */
+  
+  .md-container {
+    background:
+      radial-gradient(
+        ellipse at 95% 0%,
+        rgba(236, 72, 153, 0.15),
+        transparent 45%
+      ),
+      radial-gradient(
+        ellipse at 0% 85%,
+        rgba(155, 66, 110, 0.10),
+        transparent 40%
+      ),
+      #0b090e;
+  }
+  
+  /* Header gradient */
+  
+  .md-header {
+    background: linear-gradient(
+      115deg,
+      #100b15 0%,
+      #462039 65%,
+      #9b426e 100%
+    );
+  
+    box-shadow: 0 2px 20px rgba(236, 72, 153, 0.12);
+  }
+  
+  /* Navigation bar */
+  
+  .md-tabs {
+    background: linear-gradient(
+      115deg,
+      #100b15,
+      #462039,
+      #783452
+    );
+  
+    border-bottom: 1px solid rgba(244, 114, 182, 0.2);
+  }
+  
+  .md-tabs__link--active {
+    color: #ffffff;
+  }
+  
+  /* Main page headings */
+  
+  .md-typeset h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+  
+    background: linear-gradient(
+      100deg,
+      #fce7f3,
+      #f9a8d4,
+      #ec4899
+    );
+  
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .md-typeset h2 {
+    color: #f9a8d4;
+    font-weight: 600;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #472338;
+  }
+  
+  .md-typeset h3 {
+    color: #fbcfe8;
+  }
+  
+  /* Links */
+  
+  .md-typeset a {
+    color: #f9a8d4;
+    transition: color 0.2s ease;
+  }
+  
+  .md-typeset a:hover {
+    color: #ffffff;
+  }
+  
+  /* Tables */
+  
+  .md-typeset table:not([class]) {
+    background-color: #161017;
+    border: 1px solid #542b44;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .md-typeset table:not([class]) th {
+    background-color: #32192b;
+    color: #fce7f3;
+  }
+  
+  .md-typeset table:not([class]) td {
+    border-color: #402333;
+  }
+  
+  .md-typeset table:not([class]) tr:hover {
+    background-color: #251321;
+  }
+  
+  /* Project and information cards */
+  
+  .md-typeset .grid.cards > ul > li {
+    background: linear-gradient(
+      145deg,
+      #1b101b,
+      #100c13
+    );
+  
+    border: 1px solid #542b44;
+    border-radius: 12px;
+    padding: 20px;
+  
+    transition:
+      transform 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.25s ease;
+  }
+  
+  .md-typeset .grid.cards > ul > li:hover {
+    transform: translateY(-3px);
+    border-color: #f472b6;
+    box-shadow: 0 5px 25px rgba(236, 72, 153, 0.12);
+  }
+  
+  /* Code blocks */
+  
+  .md-typeset pre > code {
+    border: 1px solid #402333;
+    border-radius: 8px;
+  }
+  
+  /* Sidebar navigation */
+  
+  .md-nav__link--active {
+    color: #f9a8d4 !important;
+  }
+  
+  .md-nav__link:hover {
+    color: #f472b6 !important;
+  }
+  
+  /* Search */
+  
+  .md-search__form {
+    background-color: rgba(11, 9, 14, 0.45);
+    border-radius: 8px;
+  }
+  
+  /* Footer */
+  
+  .md-footer {
+    border-top: 1px solid #402333;
+  }
+  
+  /* Text selection */
+  
+  ::selection {
+    background: #9b426e;
+    color: #ffffff;
+  }
+  
+  /* Accessibility */
+  
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      transition: none !important;
+    }
+  }
