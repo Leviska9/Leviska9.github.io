@@ -1,19 +1,13 @@
-name: MKdocs Page Deployment
-on:
-   push:
-     branches: [ "main" ]
-   pull_request:
-     branches: [ "main" ]
-   workflow_dispatch:
-jobs:
-   build:
-      runs-on: ubuntu-latest
-      permissions:
-        contents: write
-      steps:
-        - uses: actions/checkout@v4
-        - uses: actions/setup-python@v5
-          with:
-            python-version: 3.12
-        - run: pip install mkdocs-material
-        - run: mkdocs gh-deploy --config-file mkdocs.yml --force
+site_name: Valeria Chazmava | Cybersecurity Portfolio
+site_url: https://leviska9.github.io/
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - About Me: about.md
+  - Education: education.md
+  - Work Experience: work.md
+  - Projects: projects.md
+  - Awards: awards.md
